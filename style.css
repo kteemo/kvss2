@@ -1,0 +1,203 @@
+/* 기존 body, .container, .screen, h1, h2, form, instruction-box 스타일은 그대로 유지 */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+h1, h2 {
+    color: #1d3557;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #495057;
+}
+
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.instruction-box {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px 30px;
+    text-align: left;
+    margin: 30px 0;
+    border: 1px solid #e9ecef;
+}
+
+.instruction-box ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.instruction-box li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    line-height: 1.6;
+    padding-left: 25px;
+    position: relative;
+}
+
+.instruction-box li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #007bff;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.instruction-box li.warning {
+    color: #c81e1e;
+    font-weight: bold;
+}
+
+.cta-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+.test-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.progress-info {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #495057;
+}
+
+.question {
+    font-size: 1.4em;
+    margin: 40px 0;
+    line-height: 1.5;
+}
+
+.info {
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-top: 30px;
+}
+
+.options-grid {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.options-grid.wide {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.options-grid:not(.wide) {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.option-btn {
+    padding: 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.option-btn:hover {
+    background-color: #e2e6ea;
+    transform: translateY(-2px);
+}
+
+/* --- 추가된 스타일 --- */
+.option-btn.success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    font-weight: bold;
+}
+.option-btn.success:hover {
+    background-color: #b1dfbb;
+}
+
+.option-btn.danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+    font-weight: bold;
+}
+.option-btn.danger:hover {
+    background-color: #f1b0b7;
+}
+/* --- --- */
+
+#results-summary {
+    text-align: left;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.final-score {
+    font-size: 3em;
+    font-weight: bold;
+    color: #007bff;
+    text-align: center;
+    margin: 10px 0 20px;
+}
